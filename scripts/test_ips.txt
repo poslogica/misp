@@ -1,0 +1,4 @@
+# Test DDoS IPs for interactive upload
+203.0.113.100
+198.51.100.200
+192.0.2.150

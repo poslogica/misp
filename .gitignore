@@ -1,0 +1,136 @@
+# MISP Docker Deployment .gitignore
+
+# Secrets and sensitive configuration
+.secrets
+*.key
+*.pem
+*.p12
+*.pfx
+config.php
+!config.php.template
+.env
+.secret
+
+# SSL certificates
+ssl/cert.pem
+ssl/key.pem
+ssl/dhparams.pem
+ssl/*.crt
+ssl/*.key
+ssl/*.pem
+
+# GPG keys and keyrings
+gnupg/
+*.gpg
+*.asc
+
+# Logs
+logs/
+*.log
+log/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+*.tmp
+
+# Cache directories
+cache/
+.cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Docker related
+.docker/
+docker-compose.override.yml
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PHP
+vendor/
+composer.lock
+.phpunit.result.cache
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+
+# MISP specific
+files/scripts/tmp/
+files/img/orgs/*
+files/img/custom/*
+!files/img/orgs/.gitkeep
+!files/img/custom/.gitkeep
+
+# Custom modules (if they contain sensitive data)
+#ustom/*/config/
+custom
+configs
+files
+ssl
